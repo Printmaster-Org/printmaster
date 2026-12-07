@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.4
 
 # Build stage (uses BuildKit cache mounts for faster dependency download and compile cache)
-FROM golang:1.27.3-alpine AS builder
+FROM golang:1.27.4-alpine AS builder
 
 WORKDIR /build
 
@@ -44,7 +44,7 @@ RUN --mount=type=cache,target=/go/pkg/mod \
         -o printmaster-agent .
 
 # Runtime stage - use Alpine for minimal size with shell support for entrypoint
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="PrintMaster Agent" \
     org.opencontainers.image.description="Site-local printer discovery, SNMP metrics, and fleet reporting. Docs: https://docs.printmaster.work/deployment/docker/" \
