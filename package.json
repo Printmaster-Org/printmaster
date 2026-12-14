@@ -3,11 +3,11 @@
   "version": "0.0.0",
   "private": true,
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "baseline-browser-mapping": "^2.11.32",
+    "@playwright/test": "^1.66.0",
+    "baseline-browser-mapping": "^2.11.44",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.6.0"
   },
   "overrides": {
     "@istanbuljs/load-nyc-config": {
